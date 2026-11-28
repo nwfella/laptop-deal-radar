@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-27 20:31 UTC",
+ "generated_utc": "2026-11-28 17:03 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -88,12 +88,12 @@
     "gen": 11,
     "label": "Latitude 5400-series",
     "usd": 204.0,
-    "n": 7,
+    "n": 5,
     "live": true,
-    "observed_min": 399.0,
-    "observed_median": 529.0,
+    "observed_min": 499.0,
+    "observed_median": 539.0,
     "configured": 204.0,
-    "basis": "cheapest warranted observed $399.00 (7 listings) vs configured $204.00 - using the lower"
+    "basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower"
    },
    "latitude_7400|11": {
     "family": "latitude_7400",
@@ -131,7 +131,7 @@
    "latitude_5400|11",
    "latitude_7400|11"
   ],
-  "updated_utc": "2026-11-27T20:29:35Z"
+  "updated_utc": "2026-11-28T17:01:28Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -145,8 +145,8 @@
  },
  "source_health": [
   {
-   "line": "[ok] GreenIT (IE): 22 comparable laptops of 30 available",
-   "n": 22
+   "line": "[ok] GreenIT (IE): 20 comparable laptops of 28 available",
+   "n": 20
   },
   {
    "line": "[ok] Refurb.io (US): 42 comparable laptops of 49 available",
@@ -169,8 +169,8 @@
    "n": 6
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 49 listings",
-   "n": 49
+   "line": "[ok] craigslist 'elitebook 840': 51 listings",
+   "n": 51
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
@@ -186,19 +186,19 @@
   }
  ],
  "counts": {
-  "anchor_rows": 64,
-  "craigslist_rows": 134,
+  "anchor_rows": 62,
+  "craigslist_rows": 136,
   "craigslist_requests": 32,
-  "qualifying": 131,
-  "rankable": 83
+  "qualifying": 130,
+  "rankable": 81
  },
  "rejects": {
-  "parts": 27,
-  "unrecognised": 255,
+  "parts": 26,
+  "unrecognised": 250,
   "not_a_laptop": 16,
   "implausible_price": 3,
   "below_min_spec": 24,
-  "duplicate": 43
+  "duplicate": 44
  },
  "reject_samples": [
   {
@@ -381,51 +381,12 @@
    "charger_cost": 30,
    "delivered_per_unit": 180.0,
    "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $399.00 (7 listings) vs configured $204.00 - using the lower",
+   "anchor_basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower",
    "ratio": 0.882,
    "band": "pass",
    "vs_anchor_pct": -11.8,
    "doa_per_unit": null,
    "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 11,
-   "gen_source": "cpu",
-   "cpu": "Gen 11",
-   "ram_gb": null,
-   "storage_gb": 512,
-   "lot_size": 3,
-   "model": "Lenovo ThinkPad X1 Carbon",
-   "family": "thinkpad_x1",
-   "source": "Craigslist sfbay",
-   "source_kind": "craigslist",
-   "title": "Lot of 3 ThinkPad X1 Carbon 11th gen i5 16/512GB WUXGA Touchscrn+Dock",
-   "price": 450.0,
-   "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/palo-alto-lot-of-thinkpad-x1-carbon/s9nQkLHpT4fhjwykTE6dg7",
-   "lat": 37.418,
-   "lon": -122.1274,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "palo-alto-lot-of-thinkpad-x1-carbon",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 150.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 180.0,
-   "anchor": 204.0,
-   "anchor_basis": "configured benchmark (11 gen)",
-   "ratio": 0.882,
-   "band": "pass",
-   "vs_anchor_pct": -11.8,
-   "doa_per_unit": 270.0,
-   "ceiling_breach": true,
-   "spec_source": "body",
-   "body_checked": true,
-   "condition_flags": [],
-   "condition_soft": []
   },
   {
    "cpu_gen": 8,
@@ -546,9 +507,9 @@
    "title": "HP ELITEBOOK 840 G2 14\" i7 512GB 16GB",
    "price": 200.0,
    "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-jose-hp-elitebook-840-g2-14-i7/mSDq4JGGscABA2uwJLLipn",
-   "lat": 37.296,
-   "lon": -121.8939,
+   "url": "https://www.craigslist.org/view/d/san-jose-hp-elitebook-840-g2-14-i7/qw8SEWY3CA4zBs1d5RJTrg",
+   "lat": 37.2827,
+   "lon": -121.8265,
    "shipping_usd": 0.0,
    "shipping_known": true,
    "chargers_included": false,
@@ -599,6 +560,41 @@
    "ratio": 0.939,
    "band": "pass",
    "vs_anchor_pct": -6.1,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": 16,
+   "storage_gb": 256,
+   "lot_size": 1,
+   "model": "HP EliteBook 840",
+   "family": "elitebook_800",
+   "source": "Craigslist losangeles",
+   "source_kind": "craigslist",
+   "title": "HP EliteBook 840 G5 - Intel Core i5, 16GB RAM, 256GB SSD - Excellent C",
+   "price": 200.0,
+   "region": "losangeles",
+   "url": "https://www.craigslist.org/view/d/torrance-hp-elitebook-840-g5-intel-core/is8BzPwYx39RYYyEgWP1iJ",
+   "lat": 33.8397,
+   "lon": -118.3542,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "torrance-hp-elitebook-840-g5-intel-core",
+   "price_basis": "lot",
+   "spec_complete": true,
+   "unit_price": 200.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 230.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 0.958,
+   "band": "pass",
+   "vs_anchor_pct": -4.2,
    "doa_per_unit": null,
    "ceiling_breach": true
   },
@@ -805,7 +801,7 @@
    "charger_cost": 30,
    "delivered_per_unit": 280.0,
    "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $399.00 (7 listings) vs configured $204.00 - using the lower",
+   "anchor_basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower",
    "ratio": 1.373,
    "band": "pass",
    "vs_anchor_pct": 37.3,
@@ -980,7 +976,7 @@
    "charger_cost": 30,
    "delivered_per_unit": 305.0,
    "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $399.00 (7 listings) vs configured $204.00 - using the lower",
+   "anchor_basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower",
    "ratio": 1.495,
    "band": "pass",
    "vs_anchor_pct": 49.5,
