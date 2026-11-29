@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28 17:03 UTC",
+ "generated_utc": "2026-11-29 17:03 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -131,7 +131,7 @@
    "latitude_5400|11",
    "latitude_7400|11"
   ],
-  "updated_utc": "2026-11-28T17:01:28Z"
+  "updated_utc": "2026-11-29T17:01:25Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -149,8 +149,8 @@
    "n": 20
   },
   {
-   "line": "[ok] Refurb.io (US): 42 comparable laptops of 49 available",
-   "n": 42
+   "line": "[ok] Refurb.io (US): 41 comparable laptops of 48 available",
+   "n": 41
   },
   {
    "line": "[ok] craigslist 'latitude 5420': 25 listings",
@@ -165,12 +165,12 @@
    "n": 1
   },
   {
-   "line": "[ok] craigslist 'thinkpad t480': 6 listings",
-   "n": 6
+   "line": "[ok] craigslist 'thinkpad t480': 7 listings",
+   "n": 7
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 51 listings",
-   "n": 51
+   "line": "[ok] craigslist 'elitebook 840': 49 listings",
+   "n": 49
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
@@ -186,19 +186,19 @@
   }
  ],
  "counts": {
-  "anchor_rows": 62,
-  "craigslist_rows": 136,
+  "anchor_rows": 61,
+  "craigslist_rows": 135,
   "craigslist_requests": 32,
-  "qualifying": 130,
+  "qualifying": 129,
   "rankable": 81
  },
  "rejects": {
   "parts": 26,
-  "unrecognised": 250,
+  "unrecognised": 254,
   "not_a_laptop": 16,
   "implausible_price": 3,
   "below_min_spec": 24,
-  "duplicate": 44
+  "duplicate": 43
  },
  "reject_samples": [
   {
@@ -845,6 +845,41 @@
   },
   {
    "cpu_gen": 8,
+   "gen_source": "cpu",
+   "cpu": "i7 8th",
+   "ram_gb": 16,
+   "storage_gb": 512,
+   "lot_size": 1,
+   "model": "Lenovo ThinkPad X1 Carbon",
+   "family": "thinkpad_x1",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "Lenovo ThinkPad X1 Carbon i7 8th Gen 16GB RAM 512GB NVME SSD 6th Gen T",
+   "price": 250.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/bothell-lenovo-thinkpad-x1-carbon-i7/2AKqKqbJEPNUcpsteg3fsR",
+   "lat": 47.8495,
+   "lon": -122.232,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "bothell-lenovo-thinkpad-x1-carbon-i7",
+   "price_basis": "lot",
+   "spec_complete": true,
+   "unit_price": 250.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 280.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 1.167,
+   "band": "pass",
+   "vs_anchor_pct": 16.7,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
    "gen_source": "model",
    "cpu": null,
    "ram_gb": null,
@@ -1159,41 +1194,6 @@
    "ratio": 1.347,
    "band": "pass",
    "vs_anchor_pct": 34.7,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": 16,
-   "storage_gb": 256,
-   "lot_size": 1,
-   "model": "HP EliteBook 840",
-   "family": "elitebook_800",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "HP Elitebook 840 G6 i5 16GB Ram 256GB SSD Full HD Win 11",
-   "price": 300.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/vancouver-hp-elitebook-840-g6-i5-16gb/pt1zVa5sTVMBDnyh1D3n8z",
-   "lat": 49.2786,
-   "lon": -123.1163,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "vancouver-hp-elitebook-840-g6-i5-16gb",
-   "price_basis": "lot",
-   "spec_complete": true,
-   "unit_price": 300.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 330.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 1.375,
-   "band": "pass",
-   "vs_anchor_pct": 37.5,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
