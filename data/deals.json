@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29 17:03 UTC",
+ "generated_utc": "2026-11-30 17:03 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -88,12 +88,12 @@
     "gen": 11,
     "label": "Latitude 5400-series",
     "usd": 204.0,
-    "n": 5,
+    "n": 8,
     "live": true,
-    "observed_min": 499.0,
-    "observed_median": 539.0,
+    "observed_min": 399.0,
+    "observed_median": 534.0,
     "configured": 204.0,
-    "basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower"
+    "basis": "cheapest warranted observed $399.00 (8 listings) vs configured $204.00 - using the lower"
    },
    "latitude_7400|11": {
     "family": "latitude_7400",
@@ -131,7 +131,7 @@
    "latitude_5400|11",
    "latitude_7400|11"
   ],
-  "updated_utc": "2026-11-29T17:01:25Z"
+  "updated_utc": "2026-11-30T17:00:49Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -145,20 +145,20 @@
  },
  "source_health": [
   {
-   "line": "[ok] GreenIT (IE): 20 comparable laptops of 28 available",
-   "n": 20
+   "line": "[ok] GreenIT (IE): 23 comparable laptops of 31 available",
+   "n": 23
   },
   {
-   "line": "[ok] Refurb.io (US): 41 comparable laptops of 48 available",
-   "n": 41
+   "line": "[ok] Refurb.io (US): 40 comparable laptops of 47 available",
+   "n": 40
   },
   {
    "line": "[ok] craigslist 'latitude 5420': 25 listings",
    "n": 25
   },
   {
-   "line": "[ok] craigslist 'latitude 7490': 11 listings",
-   "n": 11
+   "line": "[ok] craigslist 'latitude 7490': 10 listings",
+   "n": 10
   },
   {
    "line": "[ok] craigslist 'latitude 5490': 1 listings",
@@ -169,35 +169,35 @@
    "n": 7
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 49 listings",
-   "n": 49
+   "line": "[ok] craigslist 'elitebook 840': 50 listings",
+   "n": 50
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
    "n": 17
   },
   {
-   "line": "[ok] craigslist 'latitude lot': 9 listings",
-   "n": 9
+   "line": "[ok] craigslist 'latitude lot': 10 listings",
+   "n": 10
   },
   {
-   "line": "[ok] craigslist 'thinkpad lot': 16 listings",
-   "n": 16
+   "line": "[ok] craigslist 'thinkpad lot': 15 listings",
+   "n": 15
   }
  ],
  "counts": {
-  "anchor_rows": 61,
+  "anchor_rows": 63,
   "craigslist_rows": 135,
   "craigslist_requests": 32,
   "qualifying": 129,
-  "rankable": 81
+  "rankable": 82
  },
  "rejects": {
   "parts": 26,
-  "unrecognised": 254,
-  "not_a_laptop": 16,
+  "unrecognised": 250,
+  "not_a_laptop": 15,
   "implausible_price": 3,
-  "below_min_spec": 24,
+  "below_min_spec": 26,
   "duplicate": 43
  },
  "reject_samples": [
@@ -381,7 +381,7 @@
    "charger_cost": 30,
    "delivered_per_unit": 180.0,
    "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower",
+   "anchor_basis": "cheapest warranted observed $399.00 (8 listings) vs configured $204.00 - using the lower",
    "ratio": 0.882,
    "band": "pass",
    "vs_anchor_pct": -11.8,
@@ -430,41 +430,6 @@
    "ram_gb": null,
    "storage_gb": null,
    "lot_size": 1,
-   "model": "Dell Latitude 7490",
-   "family": "latitude_7400",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "Dell Latitude 7490-11os",
-   "price": 180.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/newberg-dell-latitude-os/bLUqBngRH9Ndnaqz8QwdsL",
-   "lat": 45.3099,
-   "lon": -122.9685,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "newberg-dell-latitude-os",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 180.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 210.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 0.875,
-   "band": "pass",
-   "vs_anchor_pct": -12.5,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
    "model": "Dell Latitude 5490",
    "family": "latitude_5400",
    "source": "Craigslist sfbay",
@@ -479,41 +444,6 @@
    "shipping_known": true,
    "chargers_included": false,
    "slug": "concord-laptop-dell-latitude-5490-core",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 200.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 230.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 0.958,
-   "band": "pass",
-   "vs_anchor_pct": -4.2,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "HP EliteBook 840",
-   "family": "elitebook_800",
-   "source": "Craigslist sfbay",
-   "source_kind": "craigslist",
-   "title": "HP ELITEBOOK 840 G2 14\" i7 512GB 16GB",
-   "price": 200.0,
-   "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-jose-hp-elitebook-840-g2-14-i7/qw8SEWY3CA4zBs1d5RJTrg",
-   "lat": 37.2827,
-   "lon": -121.8265,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "san-jose-hp-elitebook-840-g2-14-i7",
    "price_basis": "lot",
    "spec_complete": false,
    "unit_price": 200.0,
@@ -560,6 +490,41 @@
    "ratio": 0.939,
    "band": "pass",
    "vs_anchor_pct": -6.1,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "HP EliteBook 840",
+   "family": "elitebook_800",
+   "source": "Craigslist sfbay",
+   "source_kind": "craigslist",
+   "title": "HP ELITEBOOK 840 G2 14\" i7 512GB 16GB",
+   "price": 200.0,
+   "region": "sfbay",
+   "url": "https://www.craigslist.org/view/d/san-jose-hp-elitebook-840-g2-14-i7/qw8SEWY3CA4zBs1d5RJTrg",
+   "lat": 37.2827,
+   "lon": -121.8265,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "san-jose-hp-elitebook-840-g2-14-i7",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 200.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 230.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 0.958,
+   "band": "pass",
+   "vs_anchor_pct": -4.2,
    "doa_per_unit": null,
    "ceiling_breach": true
   },
@@ -801,7 +766,7 @@
    "charger_cost": 30,
    "delivered_per_unit": 280.0,
    "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower",
+   "anchor_basis": "cheapest warranted observed $399.00 (8 listings) vs configured $204.00 - using the lower",
    "ratio": 1.373,
    "band": "pass",
    "vs_anchor_pct": 37.3,
@@ -1011,7 +976,7 @@
    "charger_cost": 30,
    "delivered_per_unit": 305.0,
    "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower",
+   "anchor_basis": "cheapest warranted observed $399.00 (8 listings) vs configured $204.00 - using the lower",
    "ratio": 1.495,
    "band": "pass",
    "vs_anchor_pct": 49.5,
@@ -1194,6 +1159,41 @@
    "ratio": 1.347,
    "band": "pass",
    "vs_anchor_pct": 34.7,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": 16,
+   "storage_gb": 256,
+   "lot_size": 1,
+   "model": "HP EliteBook 840",
+   "family": "elitebook_800",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "HP Elitebook 840 G6 i5 16GB Ram 256GB SSD Full HD Win 11",
+   "price": 300.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/vancouver-hp-elitebook-840-g6-i5-16gb/pt1zVa5sTVMBDnyh1D3n8z",
+   "lat": 49.2786,
+   "lon": -123.1163,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "vancouver-hp-elitebook-840-g6-i5-16gb",
+   "price_basis": "lot",
+   "spec_complete": true,
+   "unit_price": 300.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 330.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 1.375,
+   "band": "pass",
+   "vs_anchor_pct": 37.5,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
