@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01 17:02 UTC",
+ "generated_utc": "2026-12-02 17:02 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -88,12 +88,12 @@
     "gen": 11,
     "label": "Latitude 5400-series",
     "usd": 204.0,
-    "n": 5,
+    "n": 3,
     "live": true,
     "observed_min": 499.0,
     "observed_median": 539.0,
     "configured": 204.0,
-    "basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower"
+    "basis": "cheapest warranted observed $499.00 (3 listings) vs configured $204.00 - using the lower"
    }
   },
   "by_gen": {
@@ -118,7 +118,7 @@
    "elitebook_800|11",
    "latitude_5400|11"
   ],
-  "updated_utc": "2026-12-01T17:00:37Z"
+  "updated_utc": "2026-12-02T17:00:41Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -136,8 +136,8 @@
    "n": 18
   },
   {
-   "line": "[ok] Refurb.io (US): 38 comparable laptops of 45 available",
-   "n": 38
+   "line": "[ok] Refurb.io (US): 37 comparable laptops of 44 available",
+   "n": 37
   },
   {
    "line": "[ok] craigslist 'latitude 5420': 23 listings",
@@ -156,8 +156,8 @@
    "n": 7
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 52 listings",
-   "n": 52
+   "line": "[ok] craigslist 'elitebook 840': 48 listings",
+   "n": 48
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
@@ -173,18 +173,18 @@
   }
  ],
  "counts": {
-  "anchor_rows": 56,
-  "craigslist_rows": 135,
+  "anchor_rows": 55,
+  "craigslist_rows": 131,
   "craigslist_requests": 32,
-  "qualifying": 121,
-  "rankable": 75
+  "qualifying": 117,
+  "rankable": 71
  },
  "rejects": {
-  "unrecognised": 256,
-  "parts": 26,
+  "unrecognised": 249,
+  "parts": 30,
   "not_a_laptop": 16,
   "implausible_price": 3,
-  "below_min_spec": 27,
+  "below_min_spec": 26,
   "duplicate": 43
  },
  "reject_samples": [
@@ -368,7 +368,7 @@
    "charger_cost": 30,
    "delivered_per_unit": 180.0,
    "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $499.00 (5 listings) vs configured $204.00 - using the lower",
+   "anchor_basis": "cheapest warranted observed $499.00 (3 listings) vs configured $204.00 - using the lower",
    "ratio": 0.882,
    "band": "pass",
    "vs_anchor_pct": -11.8,
@@ -431,41 +431,6 @@
    "shipping_known": true,
    "chargers_included": false,
    "slug": "concord-laptop-dell-latitude-5490-core",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 200.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 230.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 0.958,
-   "band": "pass",
-   "vs_anchor_pct": -4.2,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "HP EliteBook 840",
-   "family": "elitebook_800",
-   "source": "Craigslist sfbay",
-   "source_kind": "craigslist",
-   "title": "HP ELITEBOOK 840 G2 14\" i7 512GB 16GB",
-   "price": 200.0,
-   "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-jose-hp-elitebook-840-g2-14-i7/qw8SEWY3CA4zBs1d5RJTrg",
-   "lat": 37.2827,
-   "lon": -121.8265,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "san-jose-hp-elitebook-840-g2-14-i7",
    "price_basis": "lot",
    "spec_complete": false,
    "unit_price": 200.0,
@@ -988,9 +953,9 @@
    "title": "DELL LATITUDE 7490 i7 512GB 32GB",
    "price": 300.0,
    "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-jose-dell-latitude-7490-i7-512gb/nnrVMH6WSPQfFZisaqpo7Z",
-   "lat": 37.2827,
-   "lon": -121.8265,
+   "url": "https://www.craigslist.org/view/d/san-jose-dell-latitude-7490-i7-512gb/16m5ukfhPzjUGwdd2XBJid",
+   "lat": 37.296,
+   "lon": -121.8939,
    "shipping_usd": 0.0,
    "shipping_known": true,
    "chargers_included": false,
@@ -1177,6 +1142,41 @@
    "ratio": 1.76,
    "band": "pass",
    "vs_anchor_pct": 76.0,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 11,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": 16,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "Dell Latitude 7420",
+   "family": "latitude_7400",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "2025 Dell Latitude 7420 | Slim, Fast & Built for Work | 16GB RAM",
+   "price": 330.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/burnaby-2025-dell-latitude-slim-fast/19au51h7AYn7xNEqEmNtGK",
+   "lat": 49.2293,
+   "lon": -122.9684,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "burnaby-2025-dell-latitude-slim-fast",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 330.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 360.0,
+   "anchor": 204.0,
+   "anchor_basis": "configured benchmark (11 gen)",
+   "ratio": 1.765,
+   "band": "pass",
+   "vs_anchor_pct": 76.5,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
