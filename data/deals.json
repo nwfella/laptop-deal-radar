@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02 17:02 UTC",
+ "generated_utc": "2026-12-03 18:05 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -118,7 +118,7 @@
    "elitebook_800|11",
    "latitude_5400|11"
   ],
-  "updated_utc": "2026-12-02T17:00:41Z"
+  "updated_utc": "2026-12-03T18:02:30Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -132,12 +132,12 @@
  },
  "source_health": [
   {
-   "line": "[ok] GreenIT (IE): 18 comparable laptops of 27 available",
-   "n": 18
+   "line": "[ok] GreenIT (IE): 16 comparable laptops of 25 available",
+   "n": 16
   },
   {
-   "line": "[ok] Refurb.io (US): 37 comparable laptops of 44 available",
-   "n": 37
+   "line": "[ok] Refurb.io (US): 38 comparable laptops of 45 available",
+   "n": 38
   },
   {
    "line": "[ok] craigslist 'latitude 5420': 23 listings",
@@ -148,16 +148,16 @@
    "n": 10
   },
   {
-   "line": "[ok] craigslist 'latitude 5490': 1 listings",
-   "n": 1
+   "line": "[ok] craigslist 'latitude 5490': 4 listings",
+   "n": 4
   },
   {
    "line": "[ok] craigslist 'thinkpad t480': 7 listings",
    "n": 7
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 48 listings",
-   "n": 48
+   "line": "[ok] craigslist 'elitebook 840': 47 listings",
+   "n": 47
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
@@ -173,19 +173,19 @@
   }
  ],
  "counts": {
-  "anchor_rows": 55,
-  "craigslist_rows": 131,
+  "anchor_rows": 54,
+  "craigslist_rows": 133,
   "craigslist_requests": 32,
   "qualifying": 117,
   "rankable": 71
  },
  "rejects": {
-  "unrecognised": 249,
-  "parts": 30,
+  "unrecognised": 262,
+  "parts": 28,
   "not_a_laptop": 16,
   "implausible_price": 3,
   "below_min_spec": 26,
-  "duplicate": 43
+  "duplicate": 44
  },
  "reject_samples": [
   {
@@ -252,13 +252,51 @@
  "solution": {
   "want_units": 3,
   "budget_usd": 700.0,
-  "units_found": 1,
-  "spent_usd": 180.0,
-  "per_unit": 180.0,
+  "units_found": 2,
+  "spent_usd": 350.0,
+  "per_unit": 175.0,
   "feasible": false,
   "blocked_by_budget": false,
-  "candidates_considered": 1,
+  "candidates_considered": 2,
   "picks": [
+   {
+    "cpu_gen": 8,
+    "gen_source": "model",
+    "cpu": null,
+    "ram_gb": null,
+    "storage_gb": null,
+    "lot_size": 1,
+    "model": "Dell Latitude 5490",
+    "family": "latitude_5400",
+    "source": "Craigslist losangeles",
+    "source_kind": "craigslist",
+    "title": "Dell Latitude 5490 14\" Laptop",
+    "price": 140.0,
+    "region": "losangeles",
+    "url": "https://www.craigslist.org/view/d/garden-grove-dell-latitude-laptop/bog58QVcfYkttDmgqEGgEe",
+    "lat": 33.7869,
+    "lon": -117.9273,
+    "shipping_usd": 0.0,
+    "shipping_known": true,
+    "chargers_included": false,
+    "slug": "garden-grove-dell-latitude-laptop",
+    "price_basis": "lot",
+    "spec_complete": false,
+    "unit_price": 140.0,
+    "unit_shipping": 0.0,
+    "charger_cost": 30,
+    "delivered_per_unit": 170.0,
+    "anchor": 240.0,
+    "anchor_basis": "configured benchmark (8 gen)",
+    "ratio": 0.708,
+    "band": "fair",
+    "vs_anchor_pct": -29.2,
+    "doa_per_unit": null,
+    "ceiling_breach": false,
+    "body_checked": true,
+    "condition_flags": [],
+    "condition_soft": []
+   },
    {
     "cpu_gen": 8,
     "gen_source": "model",
@@ -301,6 +339,44 @@
   ]
  },
  "deals": [
+  {
+   "cpu_gen": 8,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "Dell Latitude 5490",
+   "family": "latitude_5400",
+   "source": "Craigslist losangeles",
+   "source_kind": "craigslist",
+   "title": "Dell Latitude 5490 14\" Laptop",
+   "price": 140.0,
+   "region": "losangeles",
+   "url": "https://www.craigslist.org/view/d/garden-grove-dell-latitude-laptop/bog58QVcfYkttDmgqEGgEe",
+   "lat": 33.7869,
+   "lon": -117.9273,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "garden-grove-dell-latitude-laptop",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 140.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 170.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 0.708,
+   "band": "fair",
+   "vs_anchor_pct": -29.2,
+   "doa_per_unit": null,
+   "ceiling_breach": false,
+   "body_checked": true,
+   "condition_flags": [],
+   "condition_soft": []
+  },
   {
    "cpu_gen": 8,
    "gen_source": "model",
@@ -617,6 +693,41 @@
    "ratio": 1.125,
    "band": "pass",
    "vs_anchor_pct": 12.5,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "Dell Latitude 5490",
+   "family": "latitude_5400",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "Dell Laptop - Latitude 5490 - Windows 11 - 8 Gig DDR4 - Works great!",
+   "price": 245.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/corvallis-dell-laptop-latitude-windows/en8W44ebcHF7C1Kzizao3A",
+   "lat": 44.5904,
+   "lon": -123.2722,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "corvallis-dell-laptop-latitude-windows",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 245.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 275.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 1.146,
+   "band": "pass",
+   "vs_anchor_pct": 14.6,
    "doa_per_unit": null,
    "ceiling_breach": true
   },
@@ -1107,76 +1218,6 @@
    "ratio": 1.76,
    "band": "pass",
    "vs_anchor_pct": 76.0,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 11,
-   "gen_source": "cpu",
-   "cpu": "i5-11th",
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "HP EliteBook 840",
-   "family": "elitebook_800",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "BLACK FRIDAY $100 OFF SALE! HP EliteBook 840 G8 | i5-11th/16GB/256GB |",
-   "price": 329.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/richmond-black-friday-100-off-sale-hp/wb3avj1R2F9AoBqfwhmm4x",
-   "lat": 49.1867,
-   "lon": -123.0803,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "richmond-black-friday-100-off-sale-hp",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 329.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 359.0,
-   "anchor": 204.0,
-   "anchor_basis": "cheapest warranted observed $599.00 (3 listings) vs configured $204.00 - using the lower",
-   "ratio": 1.76,
-   "band": "pass",
-   "vs_anchor_pct": 76.0,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 11,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": 16,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "Dell Latitude 7420",
-   "family": "latitude_7400",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "2025 Dell Latitude 7420 | Slim, Fast & Built for Work | 16GB RAM",
-   "price": 330.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/burnaby-2025-dell-latitude-slim-fast/19au51h7AYn7xNEqEmNtGK",
-   "lat": 49.2293,
-   "lon": -122.9684,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "burnaby-2025-dell-latitude-slim-fast",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 330.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 360.0,
-   "anchor": 204.0,
-   "anchor_basis": "configured benchmark (11 gen)",
-   "ratio": 1.765,
-   "band": "pass",
-   "vs_anchor_pct": 76.5,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
