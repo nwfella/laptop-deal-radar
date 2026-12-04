@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03 18:05 UTC",
+ "generated_utc": "2026-12-04 17:02 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -118,7 +118,7 @@
    "elitebook_800|11",
    "latitude_5400|11"
   ],
-  "updated_utc": "2026-12-03T18:02:30Z"
+  "updated_utc": "2026-12-04T17:00:37Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -132,12 +132,12 @@
  },
  "source_health": [
   {
-   "line": "[ok] GreenIT (IE): 16 comparable laptops of 25 available",
+   "line": "[ok] GreenIT (IE): 16 comparable laptops of 23 available",
    "n": 16
   },
   {
-   "line": "[ok] Refurb.io (US): 38 comparable laptops of 45 available",
-   "n": 38
+   "line": "[ok] Refurb.io (US): 41 comparable laptops of 49 available",
+   "n": 41
   },
   {
    "line": "[ok] craigslist 'latitude 5420': 23 listings",
@@ -156,8 +156,8 @@
    "n": 7
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 47 listings",
-   "n": 47
+   "line": "[ok] craigslist 'elitebook 840': 48 listings",
+   "n": 48
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
@@ -173,16 +173,16 @@
   }
  ],
  "counts": {
-  "anchor_rows": 54,
-  "craigslist_rows": 133,
+  "anchor_rows": 57,
+  "craigslist_rows": 134,
   "craigslist_requests": 32,
-  "qualifying": 117,
-  "rankable": 71
+  "qualifying": 121,
+  "rankable": 72
  },
  "rejects": {
   "unrecognised": 262,
   "parts": 28,
-  "not_a_laptop": 16,
+  "not_a_laptop": 17,
   "implausible_price": 3,
   "below_min_spec": 26,
   "duplicate": 44
@@ -219,19 +219,9 @@
    "price": 499.0
   },
   {
-   "reason": "not_a_laptop",
-   "title": "Manhattan Laptop and Tablet Stand, Adjustable (5 positions), Suitable for all tablets and ",
-   "price": 20.0
-  },
-  {
    "reason": "unrecognised",
    "title": "Manhattan London Laptop Bag 15.6\"",
    "price": 15.0
-  },
-  {
-   "reason": "parts",
-   "title": "V7 J153400 33.8 cm (13.3\") Sleeve case Black",
-   "price": 10.0
   },
   {
    "reason": "not_a_laptop",
@@ -247,6 +237,16 @@
    "reason": "not_a_laptop",
    "title": "HP Chromebook 11 G8 EE AMD A4-9120C 32GB eMMC 4GB RAM 11.6\" Chrome OS - Refurbished",
    "price": 149.0
+  },
+  {
+   "reason": "not_a_laptop",
+   "title": "Dell Chromebook 3100 2-in-1 11.6\"  Celeron N4000 1.1 GHz 8 GB 32GB Chrome OS - Refurbished",
+   "price": 229.0
+  },
+  {
+   "reason": "not_a_laptop",
+   "title": "\ud83d\udd25 Mystery Surprise! Receive a Windows 11 Laptop or Tablet A-Grade",
+   "price": 189.0
   }
  ],
  "solution": {
