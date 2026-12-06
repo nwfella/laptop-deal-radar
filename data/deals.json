@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06 03:25 UTC",
+ "generated_utc": "2026-12-06 17:12 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -118,7 +118,7 @@
    "elitebook_800|11",
    "latitude_5400|11"
   ],
-  "updated_utc": "2026-12-06T03:22:37Z"
+  "updated_utc": "2026-12-06T17:09:49Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -132,36 +132,32 @@
  },
  "source_health": [
   {
-   "line": "[warn] GreenIT (IE): <urlopen error [Errno 11001] getaddrinfo - using 16 cached rows from 2026-12-04 17:00 UTC",
+   "line": "[warn] GreenIT (IE): HTTP Error 429: Too Many Requests - using 16 cached rows from 2026-12-04 17:00 UTC",
    "n": 16
   },
   {
-   "line": "[warn] Refurb.io (US): <urlopen error [Errno 11001] getaddrinfo - using 41 cached rows from 2026-12-04 17:00 UTC",
+   "line": "[warn] Refurb.io (US): HTTP Error 429: Too Many Requests - using 41 cached rows from 2026-12-04 17:00 UTC",
    "n": 41
   },
   {
-   "line": "[warn] craigslist b1 q='latitude 5420': <urlopen error [Errno 11001] getaddrinfo",
-   "n": 0
+   "line": "[ok] craigslist 'latitude 5420': 23 listings",
+   "n": 23
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 20 listings",
-   "n": 20
-  },
-  {
-   "line": "[ok] craigslist 'latitude 7490': 10 listings",
-   "n": 10
+   "line": "[ok] craigslist 'latitude 7490': 9 listings",
+   "n": 9
   },
   {
    "line": "[ok] craigslist 'latitude 5490': 5 listings",
    "n": 5
   },
   {
-   "line": "[ok] craigslist 'thinkpad t480': 6 listings",
-   "n": 6
+   "line": "[ok] craigslist 'thinkpad t480': 5 listings",
+   "n": 5
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 47 listings",
-   "n": 47
+   "line": "[ok] craigslist 'elitebook 840': 45 listings",
+   "n": 45
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
@@ -178,16 +174,16 @@
  ],
  "counts": {
   "anchor_rows": 57,
-  "craigslist_rows": 132,
+  "craigslist_rows": 131,
   "craigslist_requests": 32,
-  "qualifying": 119,
-  "rankable": 71
+  "qualifying": 118,
+  "rankable": 70
  },
  "rejects": {
   "parts": 29,
-  "unrecognised": 245,
+  "unrecognised": 243,
   "implausible_price": 3,
-  "not_a_laptop": 10,
+  "not_a_laptop": 9,
   "below_min_spec": 28,
   "duplicate": 42
  },
@@ -680,41 +676,6 @@
    "ram_gb": null,
    "storage_gb": null,
    "lot_size": 1,
-   "model": "Dell Latitude 7490",
-   "family": "latitude_7400",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "Dell Latitude 7490 Laptop",
-   "price": 240.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/seattle-dell-latitude-7490-laptop/tUY8uv7yaHjATC3ZrfbvXG",
-   "lat": 47.663,
-   "lon": -122.3188,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "seattle-dell-latitude-7490-laptop",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 240.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 270.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 1.125,
-   "band": "pass",
-   "vs_anchor_pct": 12.5,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
    "model": "HP EliteBook 840",
    "family": "elitebook_800",
    "source": "Craigslist losangeles",
@@ -836,41 +797,6 @@
    "slug": "pleasanton-dell-latitude-7490-i7-8650u",
    "price_basis": "lot",
    "spec_complete": false,
-   "unit_price": 250.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 280.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 1.167,
-   "band": "pass",
-   "vs_anchor_pct": 16.7,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "cpu",
-   "cpu": "i7 8th",
-   "ram_gb": 16,
-   "storage_gb": 512,
-   "lot_size": 1,
-   "model": "Lenovo ThinkPad X1 Carbon",
-   "family": "thinkpad_x1",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "Lenovo ThinkPad X1 Carbon i7 8th Gen 16GB RAM 512GB NVME SSD 6th Gen T",
-   "price": 250.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/bothell-lenovo-thinkpad-x1-carbon-i7/2AKqKqbJEPNUcpsteg3fsR",
-   "lat": 47.8495,
-   "lon": -122.232,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "bothell-lenovo-thinkpad-x1-carbon-i7",
-   "price_basis": "lot",
-   "spec_complete": true,
    "unit_price": 250.0,
    "unit_shipping": 0.0,
    "charger_cost": 30,
@@ -1265,6 +1191,76 @@
    "ratio": 1.424,
    "band": "pass",
    "vs_anchor_pct": 42.4,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 11,
+   "gen_source": "cpu",
+   "cpu": "i5-11th",
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "HP EliteBook 840",
+   "family": "elitebook_800",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "-HP Elitebook 840 G8 i5-11th/16G Ram/256G SSD )with 90 day warranty",
+   "price": 329.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/delta-hp-elitebook-840-g8-i5-11th-16g/aydmCTKaeEndT7AqQomCHY",
+   "lat": 49.1741,
+   "lon": -122.8901,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "delta-hp-elitebook-840-g8-i5-11th-16g",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 329.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 359.0,
+   "anchor": 204.0,
+   "anchor_basis": "cheapest warranted observed $599.00 (3 listings) vs configured $204.00 - using the lower",
+   "ratio": 1.76,
+   "band": "pass",
+   "vs_anchor_pct": 76.0,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 11,
+   "gen_source": "cpu",
+   "cpu": "i5-11th",
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "HP EliteBook 840",
+   "family": "elitebook_800",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "BLACK FRIDAY $100 OFF SALE! HP EliteBook 840 G8 | i5-11th/16GB/256GB |",
+   "price": 329.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/richmond-black-friday-100-off-sale-hp/wb3avj1R2F9AoBqfwhmm4x",
+   "lat": 49.1867,
+   "lon": -123.0803,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "richmond-black-friday-100-off-sale-hp",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 329.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 359.0,
+   "anchor": 204.0,
+   "anchor_basis": "cheapest warranted observed $599.00 (3 listings) vs configured $204.00 - using the lower",
+   "ratio": 1.76,
+   "band": "pass",
+   "vs_anchor_pct": 76.0,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
