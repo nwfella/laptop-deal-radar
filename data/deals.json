@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14 20:22 UTC",
+ "generated_utc": "2026-12-15 17:12 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -105,7 +105,7 @@
   "live_keys": [
    "latitude_5400|12"
   ],
-  "updated_utc": "2026-12-14T20:19:50Z"
+  "updated_utc": "2026-12-15T17:10:02Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -119,16 +119,16 @@
  },
  "source_health": [
   {
-   "line": "[ok] GreenIT (IE): 18 comparable laptops of 27 available",
+   "line": "[warn] GreenIT (IE): HTTP Error 429: Too Many Requests - using 18 cached rows from 2026-12-14 20:19 UTC",
    "n": 18
   },
   {
-   "line": "[ok] Refurb.io (US): 32 comparable laptops of 40 available",
+   "line": "[warn] Refurb.io (US): HTTP Error 429: Too Many Requests - using 32 cached rows from 2026-12-14 20:19 UTC",
    "n": 32
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 26 listings",
-   "n": 26
+   "line": "[ok] craigslist 'latitude 5420': 29 listings",
+   "n": 29
   },
   {
    "line": "[ok] craigslist 'latitude 7490': 9 listings",
@@ -139,8 +139,8 @@
    "n": 5
   },
   {
-   "line": "[ok] craigslist 'thinkpad t480': 10 listings",
-   "n": 10
+   "line": "[ok] craigslist 'thinkpad t480': 11 listings",
+   "n": 11
   },
   {
    "line": "[ok] craigslist 'elitebook 840': 47 listings",
@@ -161,81 +161,81 @@
  ],
  "counts": {
   "anchor_rows": 50,
-  "craigslist_rows": 139,
+  "craigslist_rows": 143,
   "craigslist_requests": 32,
-  "qualifying": 114,
-  "rankable": 71
+  "qualifying": 118,
+  "rankable": 74
  },
  "rejects": {
-  "parts": 37,
-  "unrecognised": 225,
-  "not_a_laptop": 14,
+  "parts": 30,
+  "unrecognised": 213,
   "implausible_price": 3,
-  "below_min_spec": 30,
-  "duplicate": 43,
+  "not_a_laptop": 7,
+  "below_min_spec": 29,
+  "duplicate": 44,
   "condition:parts_removed": 1,
   "condition:bios_locked": 1
  },
  "reject_samples": [
   {
    "reason": "parts",
-   "title": "DICOTA Laptop Sleeve PERFECT 15-15.6\"",
-   "price": 29.0
+   "title": "Dell Latitude 5420 14\u201d i5 8GB 256G NVMe SSD Laptop Win11 USB-C Charger",
+   "price": 250.0
+  },
+  {
+   "reason": "unrecognised",
+   "title": "\ud83d\udd25 BLACK FRIDAY DEAL | Dell Latitude Rugged 5420",
+   "price": 599.0
   },
   {
    "reason": "parts",
-   "title": "DICOTA Laptop Sleeve PERFECT 14-14.1\"",
-   "price": 29.0
+   "title": "DELL 130W 19.5V 6.7A  AC Adapter Dell XPS15 XPS1 ALIENWARE",
+   "price": 35.0
   },
   {
-   "reason": "unrecognised",
-   "title": "Mobilis The One Essential 35.6 cm (14\") Briefcase Black, Grey",
-   "price": 15.0
+   "reason": "implausible_price",
+   "title": "Dell Latitude 5420 14\" Windows 11 laptop",
+   "price": 170.0
   },
   {
    "reason": "parts",
-   "title": "DICOTA Laptop Sleeve PERFECT 16-17.3\"",
-   "price": 29.0
+   "title": "Dell Latitude 5420 14\" Matte LCD FHD Screen Assembly B grade",
+   "price": 100.0
   },
   {
    "reason": "unrecognised",
-   "title": "TERRA Laptop Bag PRO818 (17.3\")",
-   "price": 30.0
+   "title": "Dell Refurbished, In the box Dell Latitude Laptop i7, 16GB RAM,",
+   "price": 320.0
+  },
+  {
+   "reason": "parts",
+   "title": "Dell Latitude 5420 14\" Matte LCD FHD Screen Assembly B grade",
+   "price": 100.0
   },
   {
    "reason": "unrecognised",
-   "title": "TERRA Laptop Bag PRO813 (14.1\")",
-   "price": 30.0
+   "title": "Dell Refurbished, In the box Dell Latitude Laptop i7, 16GB RAM,",
+   "price": 320.0
+  },
+  {
+   "reason": "implausible_price",
+   "title": "Dell Latitude 5420 14\" Windows 11 laptop",
+   "price": 170.0
   },
   {
    "reason": "unrecognised",
-   "title": "TERRA Laptop Bag PRO811 (13.3\")",
-   "price": 30.0
+   "title": "Dell Latitude E7490 Laptop \u2013 i7, 16GB RAM, 512GB SSD",
+   "price": 295.0
   },
   {
    "reason": "unrecognised",
-   "title": "ASUS BR12CT-C81XA-3Y | Intel N150 | 8GB RAM | 128GB SSD | Windows 11 Pro | 3 Year Warranty",
-   "price": 499.0
+   "title": "Dell Latitude E7490 Laptop \u2013 i7, 16GB RAM, 512GB SSD",
+   "price": 295.0
   },
   {
-   "reason": "unrecognised",
-   "title": "Manhattan London Laptop Bag 15.6\"",
-   "price": 15.0
-  },
-  {
-   "reason": "not_a_laptop",
-   "title": "Lenovo Chromebook 500e Gen 3 2-in-1  Intel N5100 8GB 64GB SSD 11.6\"  Refurbished",
-   "price": 339.0
-  },
-  {
-   "reason": "not_a_laptop",
-   "title": "Acer 311 Chromebook 11.6\" N4020 32GB 4GB RAM Touchscreen ChromeOS",
-   "price": 159.0
-  },
-  {
-   "reason": "not_a_laptop",
-   "title": "HP Chromebook 11 G8 EE AMD A4-9120C 32GB eMMC 4GB RAM 11.6\" Chrome OS - Refurbished",
-   "price": 149.0
+   "reason": "implausible_price",
+   "title": "Dell latitude 7490 working as parts or reuse",
+   "price": 25.0
   }
  ],
  "solution": {
@@ -331,6 +331,41 @@
   },
   {
    "cpu_gen": 11,
+   "gen_source": "cpu",
+   "cpu": "i5-1145G7",
+   "ram_gb": 16,
+   "storage_gb": 256,
+   "lot_size": 1,
+   "model": "Dell Latitude 5420",
+   "family": "latitude_5400",
+   "source": "Craigslist sfbay",
+   "source_kind": "craigslist",
+   "title": "Dell Latitude 5420 14\" i5-1145G7 16GB RAM 256GB SSD - $150",
+   "price": 150.0,
+   "region": "sfbay",
+   "url": "https://www.craigslist.org/view/d/san-francisco-dell-latitude-i5-1145g7/medd8sKEMt4aoBJdT4Kd9f",
+   "lat": 37.7929,
+   "lon": -122.4079,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "san-francisco-dell-latitude-i5-1145g7",
+   "price_basis": "lot",
+   "spec_complete": true,
+   "unit_price": 150.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 180.0,
+   "anchor": 204.0,
+   "anchor_basis": "configured benchmark (11 gen)",
+   "ratio": 0.882,
+   "band": "pass",
+   "vs_anchor_pct": -11.8,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 11,
    "gen_source": "model",
    "cpu": null,
    "ram_gb": null,
@@ -398,45 +433,6 @@
    "vs_anchor_pct": -11.8,
    "doa_per_unit": null,
    "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 11,
-   "gen_source": "cpu",
-   "cpu": "Gen 11",
-   "ram_gb": null,
-   "storage_gb": 512,
-   "lot_size": 3,
-   "model": "Lenovo ThinkPad X1 Carbon",
-   "family": "thinkpad_x1",
-   "source": "Craigslist sfbay",
-   "source_kind": "craigslist",
-   "title": "Lot of 3 ThinkPad X1 Carbon 11th gen i5 16/512GB WUXGA Touchscrn+Dock",
-   "price": 450.0,
-   "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-francisco-lot-of-thinkpad-x1-carbon/uK8mVq2JnXn4jCPouYaKkZ",
-   "lat": 37.7211,
-   "lon": -122.4754,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "san-francisco-lot-of-thinkpad-x1-carbon",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 150.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 180.0,
-   "anchor": 204.0,
-   "anchor_basis": "configured benchmark (11 gen)",
-   "ratio": 0.882,
-   "band": "pass",
-   "vs_anchor_pct": -11.8,
-   "doa_per_unit": 270.0,
-   "ceiling_breach": true,
-   "spec_source": "body",
-   "body_checked": true,
-   "condition_flags": [],
-   "condition_soft": []
   },
   {
    "cpu_gen": 8,
@@ -706,6 +702,41 @@
    "slug": "seattle-dell-latitude-7490-laptop",
    "price_basis": "lot",
    "spec_complete": false,
+   "unit_price": 240.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 270.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 1.125,
+   "band": "pass",
+   "vs_anchor_pct": 12.5,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "cpu",
+   "cpu": "i7-8650U",
+   "ram_gb": 16,
+   "storage_gb": 512,
+   "lot_size": 1,
+   "model": "Lenovo ThinkPad T480",
+   "family": "thinkpad_t",
+   "source": "Craigslist losangeles",
+   "source_kind": "craigslist",
+   "title": "14\" Touch Lenovo ThinkPad T480s, i7-8650U, 16GB, 512GB SSD, Win 11",
+   "price": 240.0,
+   "region": "losangeles",
+   "url": "https://www.craigslist.org/view/d/northridge-14-touch-lenovo-thinkpad/up6s2Z6mAHyw9Foa6E1ktK",
+   "lat": 34.2353,
+   "lon": -118.5188,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "northridge-14-touch-lenovo-thinkpad",
+   "price_basis": "lot",
+   "spec_complete": true,
    "unit_price": 240.0,
    "unit_shipping": 0.0,
    "charger_cost": 30,
@@ -1139,41 +1170,6 @@
    "ratio": 1.375,
    "band": "pass",
    "vs_anchor_pct": 37.5,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 10,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": 32,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "HP EliteBook 840",
-   "family": "elitebook_800",
-   "source": "Craigslist sfbay",
-   "source_kind": "craigslist",
-   "title": "HP EliteBook 840 G7 32 GB Memory",
-   "price": 300.0,
-   "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/south-san-francisco-hp-elitebook-840-g7/6Lpnxrd8E8dEBu1tHodxrK",
-   "lat": 37.6574,
-   "lon": -122.4235,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "south-san-francisco-hp-elitebook-840-g7",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 300.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 330.0,
-   "anchor": 245.0,
-   "anchor_basis": "configured benchmark (10 gen)",
-   "ratio": 1.347,
-   "band": "pass",
-   "vs_anchor_pct": 34.7,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
