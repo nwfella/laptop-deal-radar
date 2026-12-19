@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18 21:57 UTC",
+ "generated_utc": "2026-12-19 17:03 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -105,7 +105,7 @@
   "live_keys": [
    "latitude_5400|12"
   ],
-  "updated_utc": "2026-12-18T21:55:13Z"
+  "updated_utc": "2026-12-19T17:01:22Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -139,8 +139,8 @@
    "n": 5
   },
   {
-   "line": "[ok] craigslist 'thinkpad t480': 12 listings",
-   "n": 12
+   "line": "[ok] craigslist 'thinkpad t480': 11 listings",
+   "n": 11
   },
   {
    "line": "[ok] craigslist 'elitebook 840': 42 listings",
@@ -161,14 +161,14 @@
  ],
  "counts": {
   "anchor_rows": 44,
-  "craigslist_rows": 138,
+  "craigslist_rows": 137,
   "craigslist_requests": 32,
-  "qualifying": 109,
-  "rankable": 71
+  "qualifying": 108,
+  "rankable": 70
  },
  "rejects": {
-  "parts": 36,
-  "unrecognised": 220,
+  "parts": 35,
+  "unrecognised": 215,
   "not_a_laptop": 13,
   "implausible_price": 5,
   "below_min_spec": 28,
@@ -685,41 +685,6 @@
   },
   {
    "cpu_gen": 8,
-   "gen_source": "cpu",
-   "cpu": "i7-8650U",
-   "ram_gb": 16,
-   "storage_gb": 512,
-   "lot_size": 1,
-   "model": "Lenovo ThinkPad T480",
-   "family": "thinkpad_t",
-   "source": "Craigslist losangeles",
-   "source_kind": "craigslist",
-   "title": "14\" Touch Lenovo ThinkPad T480s, i7-8650U, 16GB, 512GB SSD, Win 11",
-   "price": 240.0,
-   "region": "losangeles",
-   "url": "https://www.craigslist.org/view/d/northridge-14-touch-lenovo-thinkpad/up6s2Z6mAHyw9Foa6E1ktK",
-   "lat": 34.2353,
-   "lon": -118.5188,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "northridge-14-touch-lenovo-thinkpad",
-   "price_basis": "lot",
-   "spec_complete": true,
-   "unit_price": 240.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 270.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 1.125,
-   "band": "pass",
-   "vs_anchor_pct": 12.5,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
    "gen_source": "model",
    "cpu": null,
    "ram_gb": null,
@@ -1086,9 +1051,9 @@
    "title": "DELL LATITUDE 7490 i7 512GB 32GB",
    "price": 300.0,
    "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-jose-dell-latitude-7490-i7-512gb/etBzq8z6enSxKNFNRRrLVL",
-   "lat": 37.296,
-   "lon": -121.8939,
+   "url": "https://www.craigslist.org/view/d/san-jose-dell-latitude-7490-i7-512gb/pTgTStm1T1rgZxWaqRF6qc",
+   "lat": 37.2827,
+   "lon": -121.8265,
    "shipping_usd": 0.0,
    "shipping_known": true,
    "chargers_included": false,
@@ -1174,6 +1139,41 @@
    "ratio": 1.375,
    "band": "pass",
    "vs_anchor_pct": 37.5,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "cpu",
+   "cpu": "i5 8th",
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "Dell Latitude 7490",
+   "family": "latitude_7400",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "DELL Latitude 7490 14.1\" i5 8th Gen Business Grade Laptop. Near Mint.",
+   "price": 320.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/agassiz-dell-latitude-i5-8th-gen/vdHbRrd1S212oDE6mgDHQ2",
+   "lat": 49.2372,
+   "lon": -121.7662,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "agassiz-dell-latitude-i5-8th-gen",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 320.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 350.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 1.458,
+   "band": "pass",
+   "vs_anchor_pct": 45.8,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
