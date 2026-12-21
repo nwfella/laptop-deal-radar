@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20 17:04 UTC",
+ "generated_utc": "2026-12-21 17:03 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -105,7 +105,7 @@
   "live_keys": [
    "latitude_5400|12"
   ],
-  "updated_utc": "2026-12-20T17:01:50Z"
+  "updated_utc": "2026-12-21T17:01:06Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -127,24 +127,24 @@
    "n": 29
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 27 listings",
-   "n": 27
+   "line": "[ok] craigslist 'latitude 5420': 28 listings",
+   "n": 28
   },
   {
-   "line": "[ok] craigslist 'latitude 7490': 9 listings",
-   "n": 9
+   "line": "[ok] craigslist 'latitude 7490': 10 listings",
+   "n": 10
   },
   {
    "line": "[ok] craigslist 'latitude 5490': 5 listings",
    "n": 5
   },
   {
-   "line": "[ok] craigslist 'thinkpad t480': 11 listings",
-   "n": 11
+   "line": "[ok] craigslist 'thinkpad t480': 8 listings",
+   "n": 8
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 44 listings",
-   "n": 44
+   "line": "[ok] craigslist 'elitebook 840': 43 listings",
+   "n": 43
   },
   {
    "line": "[ok] craigslist 'laptop lot': 16 listings",
@@ -161,20 +161,18 @@
  ],
  "counts": {
   "anchor_rows": 44,
-  "craigslist_rows": 138,
+  "craigslist_rows": 136,
   "craigslist_requests": 32,
   "qualifying": 108,
   "rankable": 70
  },
  "rejects": {
-  "parts": 33,
-  "unrecognised": 217,
+  "parts": 35,
+  "unrecognised": 210,
   "not_a_laptop": 13,
   "implausible_price": 5,
   "below_min_spec": 28,
-  "duplicate": 44,
-  "condition:parts_removed": 1,
-  "condition:bios_locked": 1
+  "duplicate": 44
  },
  "reject_samples": [
   {
@@ -431,6 +429,41 @@
    "ratio": 0.882,
    "band": "pass",
    "vs_anchor_pct": -11.8,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": 16,
+   "storage_gb": 256,
+   "lot_size": 1,
+   "model": "Dell Latitude 7490",
+   "family": "latitude_7400",
+   "source": "Craigslist sfbay",
+   "source_kind": "craigslist",
+   "title": "Dell Latitude 7490 i7 16gb Ram 256gb NVMe SSD Drive Win 11Pro",
+   "price": 180.0,
+   "region": "sfbay",
+   "url": "https://www.craigslist.org/view/d/san-ramon-dell-latitude-7490-i7-16gb/9L6emkqBmaLegZpxVhmpNT",
+   "lat": 37.7614,
+   "lon": -121.9056,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "san-ramon-dell-latitude-7490-i7-16gb",
+   "price_basis": "lot",
+   "spec_complete": true,
+   "unit_price": 180.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 210.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 0.875,
+   "band": "pass",
+   "vs_anchor_pct": -12.5,
    "doa_per_unit": null,
    "ceiling_breach": true
   },
@@ -1135,41 +1168,6 @@
    "ratio": 1.375,
    "band": "pass",
    "vs_anchor_pct": 37.5,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "cpu",
-   "cpu": "i5 8th",
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "Dell Latitude 7490",
-   "family": "latitude_7400",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "DELL Latitude 7490 14.1\" i5 8th Gen Business Grade Laptop. Near Mint.",
-   "price": 320.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/agassiz-dell-latitude-i5-8th-gen/vdHbRrd1S212oDE6mgDHQ2",
-   "lat": 49.2372,
-   "lon": -121.7662,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "agassiz-dell-latitude-i5-8th-gen",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 320.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 350.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 1.458,
-   "band": "pass",
-   "vs_anchor_pct": 45.8,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
