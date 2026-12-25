@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24 22:08 UTC",
+ "generated_utc": "2026-12-25 17:03 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -105,7 +105,7 @@
   "live_keys": [
    "latitude_5400|12"
   ],
-  "updated_utc": "2026-12-24T22:06:30Z"
+  "updated_utc": "2026-12-25T17:01:19Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -127,8 +127,8 @@
    "n": 28
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 28 listings",
-   "n": 28
+   "line": "[ok] craigslist 'latitude 5420': 27 listings",
+   "n": 27
   },
   {
    "line": "[ok] craigslist 'latitude 7490': 10 listings",
@@ -143,8 +143,8 @@
    "n": 9
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 44 listings",
-   "n": 44
+   "line": "[ok] craigslist 'elitebook 840': 43 listings",
+   "n": 43
   },
   {
    "line": "[ok] craigslist 'laptop lot': 16 listings",
@@ -161,14 +161,14 @@
  ],
  "counts": {
   "anchor_rows": 41,
-  "craigslist_rows": 137,
+  "craigslist_rows": 135,
   "craigslist_requests": 32,
-  "qualifying": 104,
-  "rankable": 66
+  "qualifying": 102,
+  "rankable": 64
  },
  "rejects": {
   "parts": 33,
-  "unrecognised": 224,
+  "unrecognised": 220,
   "not_a_laptop": 16,
   "implausible_price": 5,
   "below_min_spec": 31,
