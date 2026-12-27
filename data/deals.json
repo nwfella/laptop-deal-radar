@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25 17:03 UTC",
+ "generated_utc": "2026-12-27 05:26 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -105,7 +105,7 @@
   "live_keys": [
    "latitude_5400|12"
   ],
-  "updated_utc": "2026-12-25T17:01:19Z"
+  "updated_utc": "2026-12-27T05:24:26Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -123,12 +123,12 @@
    "n": 13
   },
   {
-   "line": "[ok] Refurb.io (US): 28 comparable laptops of 35 available",
-   "n": 28
+   "line": "[ok] Refurb.io (US): 26 comparable laptops of 33 available",
+   "n": 26
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 27 listings",
-   "n": 27
+   "line": "[ok] craigslist 'latitude 5420': 26 listings",
+   "n": 26
   },
   {
    "line": "[ok] craigslist 'latitude 7490': 10 listings",
@@ -143,12 +143,12 @@
    "n": 9
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 43 listings",
-   "n": 43
+   "line": "[ok] craigslist 'elitebook 840': 42 listings",
+   "n": 42
   },
   {
-   "line": "[ok] craigslist 'laptop lot': 16 listings",
-   "n": 16
+   "line": "[ok] craigslist 'laptop lot': 15 listings",
+   "n": 15
   },
   {
    "line": "[ok] craigslist 'latitude lot': 10 listings",
@@ -160,18 +160,18 @@
   }
  ],
  "counts": {
-  "anchor_rows": 41,
-  "craigslist_rows": 135,
+  "anchor_rows": 39,
+  "craigslist_rows": 132,
   "craigslist_requests": 32,
-  "qualifying": 102,
-  "rankable": 64
+  "qualifying": 98,
+  "rankable": 61
  },
  "rejects": {
-  "parts": 33,
-  "unrecognised": 220,
-  "not_a_laptop": 16,
+  "parts": 30,
+  "unrecognised": 200,
+  "not_a_laptop": 13,
   "implausible_price": 5,
-  "below_min_spec": 31,
+  "below_min_spec": 30,
   "duplicate": 42,
   "condition:parts_removed": 1
  },
@@ -240,52 +240,13 @@
  "solution": {
   "want_units": 3,
   "budget_usd": 700.0,
-  "units_found": 2,
-  "spent_usd": 357.0,
-  "per_unit": 178.5,
+  "units_found": 1,
+  "spent_usd": 180.0,
+  "per_unit": 180.0,
   "feasible": false,
   "blocked_by_budget": false,
-  "candidates_considered": 2,
+  "candidates_considered": 1,
   "picks": [
-   {
-    "cpu_gen": 8,
-    "gen_source": "cpu",
-    "cpu": "i7 8650U",
-    "ram_gb": null,
-    "storage_gb": 256,
-    "lot_size": 1,
-    "model": "HP EliteBook 840",
-    "family": "elitebook_800",
-    "source": "Craigslist sfbay",
-    "source_kind": "craigslist",
-    "title": "HP EliteBook 840 G5 Touchscreen Laptop Win11 i7 8650U 256G 16Gb Office",
-    "price": 147.0,
-    "region": "sfbay",
-    "url": "https://www.craigslist.org/view/d/san-jose-hp-elitebook-840-g5/1WqyuqkzkBBCogMuGAwPe5",
-    "lat": 37.3562,
-    "lon": -121.8195,
-    "shipping_usd": 0.0,
-    "shipping_known": true,
-    "chargers_included": false,
-    "slug": "san-jose-hp-elitebook-840-g5",
-    "price_basis": "lot",
-    "spec_complete": false,
-    "unit_price": 147.0,
-    "unit_shipping": 0.0,
-    "charger_cost": 30,
-    "delivered_per_unit": 177.0,
-    "anchor": 240.0,
-    "anchor_basis": "configured benchmark (8 gen)",
-    "ratio": 0.738,
-    "band": "fair",
-    "vs_anchor_pct": -26.2,
-    "doa_per_unit": null,
-    "ceiling_breach": true,
-    "spec_source": "body",
-    "body_checked": true,
-    "condition_flags": [],
-    "condition_soft": []
-   },
    {
     "cpu_gen": 8,
     "gen_source": "model",
@@ -328,45 +289,6 @@
   ]
  },
  "deals": [
-  {
-   "cpu_gen": 8,
-   "gen_source": "cpu",
-   "cpu": "i7 8650U",
-   "ram_gb": null,
-   "storage_gb": 256,
-   "lot_size": 1,
-   "model": "HP EliteBook 840",
-   "family": "elitebook_800",
-   "source": "Craigslist sfbay",
-   "source_kind": "craigslist",
-   "title": "HP EliteBook 840 G5 Touchscreen Laptop Win11 i7 8650U 256G 16Gb Office",
-   "price": 147.0,
-   "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-jose-hp-elitebook-840-g5/1WqyuqkzkBBCogMuGAwPe5",
-   "lat": 37.3562,
-   "lon": -121.8195,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "san-jose-hp-elitebook-840-g5",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 147.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 177.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 0.738,
-   "band": "fair",
-   "vs_anchor_pct": -26.2,
-   "doa_per_unit": null,
-   "ceiling_breach": true,
-   "spec_source": "body",
-   "body_checked": true,
-   "condition_flags": [],
-   "condition_soft": []
-  },
   {
    "cpu_gen": 8,
    "gen_source": "model",
@@ -704,7 +626,7 @@
    "title": "Dell Latitude 5420",
    "price": 220.0,
    "region": "losangeles",
-   "url": "https://www.craigslist.org/view/d/tustin-dell-latitude-5420/bmKf3H9z39MF9wDFFkF7Pe",
+   "url": "https://www.craigslist.org/view/d/tustin-dell-latitude-5420/9hav9v7mdbJ2jrhn2zp9E9",
    "lat": 33.7364,
    "lon": -117.8229,
    "shipping_usd": 0.0,
@@ -1216,6 +1138,41 @@
    "ratio": 1.347,
    "band": "pass",
    "vs_anchor_pct": 34.7,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 8,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": 16,
+   "storage_gb": 256,
+   "lot_size": 1,
+   "model": "HP EliteBook 840",
+   "family": "elitebook_800",
+   "source": "Craigslist seattle",
+   "source_kind": "craigslist",
+   "title": "HP Elitebook 840 G6 i5 16GB Ram 256GB SSD Full HD Win 11",
+   "price": 300.0,
+   "region": "seattle",
+   "url": "https://www.craigslist.org/view/d/vancouver-hp-elitebook-840-g6-i5-16gb/pt1zVa5sTVMBDnyh1D3n8z",
+   "lat": 49.2786,
+   "lon": -123.1163,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "vancouver-hp-elitebook-840-g6-i5-16gb",
+   "price_basis": "lot",
+   "spec_complete": true,
+   "unit_price": 300.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 330.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 1.375,
+   "band": "pass",
+   "vs_anchor_pct": 37.5,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
