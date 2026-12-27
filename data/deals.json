@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27 05:26 UTC",
+ "generated_utc": "2026-12-27 17:03 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -105,7 +105,7 @@
   "live_keys": [
    "latitude_5400|12"
   ],
-  "updated_utc": "2026-12-27T05:24:26Z"
+  "updated_utc": "2026-12-27T17:01:24Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -127,28 +127,28 @@
    "n": 26
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 26 listings",
-   "n": 26
+   "line": "[ok] craigslist 'latitude 5420': 28 listings",
+   "n": 28
   },
   {
-   "line": "[ok] craigslist 'latitude 7490': 10 listings",
-   "n": 10
+   "line": "[ok] craigslist 'latitude 7490': 11 listings",
+   "n": 11
   },
   {
    "line": "[ok] craigslist 'latitude 5490': 5 listings",
    "n": 5
   },
   {
-   "line": "[ok] craigslist 'thinkpad t480': 9 listings",
-   "n": 9
+   "line": "[ok] craigslist 'thinkpad t480': 8 listings",
+   "n": 8
   },
   {
    "line": "[ok] craigslist 'elitebook 840': 42 listings",
    "n": 42
   },
   {
-   "line": "[ok] craigslist 'laptop lot': 15 listings",
-   "n": 15
+   "line": "[ok] craigslist 'laptop lot': 16 listings",
+   "n": 16
   },
   {
    "line": "[ok] craigslist 'latitude lot': 10 listings",
@@ -161,19 +161,18 @@
  ],
  "counts": {
   "anchor_rows": 39,
-  "craigslist_rows": 132,
+  "craigslist_rows": 135,
   "craigslist_requests": 32,
-  "qualifying": 98,
-  "rankable": 61
+  "qualifying": 99,
+  "rankable": 62
  },
  "rejects": {
-  "parts": 30,
-  "unrecognised": 200,
-  "not_a_laptop": 13,
+  "parts": 31,
+  "unrecognised": 224,
+  "not_a_laptop": 16,
   "implausible_price": 5,
-  "below_min_spec": 30,
-  "duplicate": 42,
-  "condition:parts_removed": 1
+  "below_min_spec": 31,
+  "duplicate": 44
  },
  "reject_samples": [
   {
@@ -486,7 +485,7 @@
    "title": "Dell Latitude 7490 i7 16gb Ram 256gb NVMe SSD Drive Win 11Pro",
    "price": 180.0,
    "region": "sfbay",
-   "url": "https://www.craigslist.org/view/d/san-ramon-dell-latitude-7490-i7-16gb/9L6emkqBmaLegZpxVhmpNT",
+   "url": "https://www.craigslist.org/view/d/san-ramon-dell-latitude-7490-i7-16gb/8DUrr56u7EQXbvEGCL972H",
    "lat": 37.7614,
    "lon": -121.9056,
    "shipping_usd": 0.0,
@@ -679,6 +678,41 @@
    "ratio": 1.041,
    "band": "pass",
    "vs_anchor_pct": 4.1,
+   "doa_per_unit": null,
+   "ceiling_breach": true
+  },
+  {
+   "cpu_gen": 11,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "Dell Latitude 5420",
+   "family": "latitude_5400",
+   "source": "Craigslist losangeles",
+   "source_kind": "craigslist",
+   "title": "Dell Latitude 5420",
+   "price": 240.0,
+   "region": "losangeles",
+   "url": "https://www.craigslist.org/view/d/garden-grove-dell-latitude-5420/1xqAw67D8pQbGG42U47r8t",
+   "lat": 33.775,
+   "lon": -117.974,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "garden-grove-dell-latitude-5420",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 240.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 270.0,
+   "anchor": 204.0,
+   "anchor_basis": "configured benchmark (11 gen)",
+   "ratio": 1.324,
+   "band": "pass",
+   "vs_anchor_pct": 32.4,
    "doa_per_unit": null,
    "ceiling_breach": true
   },
@@ -1138,41 +1172,6 @@
    "ratio": 1.347,
    "band": "pass",
    "vs_anchor_pct": 34.7,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": 16,
-   "storage_gb": 256,
-   "lot_size": 1,
-   "model": "HP EliteBook 840",
-   "family": "elitebook_800",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "HP Elitebook 840 G6 i5 16GB Ram 256GB SSD Full HD Win 11",
-   "price": 300.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/vancouver-hp-elitebook-840-g6-i5-16gb/pt1zVa5sTVMBDnyh1D3n8z",
-   "lat": 49.2786,
-   "lon": -123.1163,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "vancouver-hp-elitebook-840-g6-i5-16gb",
-   "price_basis": "lot",
-   "spec_complete": true,
-   "unit_price": 300.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 330.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 1.375,
-   "band": "pass",
-   "vs_anchor_pct": 37.5,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
