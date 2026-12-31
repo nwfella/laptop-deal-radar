@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30 17:16 UTC",
+ "generated_utc": "2026-12-31 19:22 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -90,7 +90,7 @@
    }
   },
   "live_keys": [],
-  "updated_utc": "2026-12-30T17:13:51Z"
+  "updated_utc": "2026-12-31T19:19:17Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -104,16 +104,16 @@
  },
  "source_health": [
   {
-   "line": "[FAIL] GreenIT (IE): <urlopen error [Errno 11001] getaddrinfo failed>",
+   "line": "[FAIL] GreenIT (IE): HTTP Error 403: Forbidden",
    "n": 0
   },
   {
-   "line": "[FAIL] Refurb.io (US): <urlopen error [Errno 11001] getaddrinfo failed>",
+   "line": "[FAIL] Refurb.io (US): HTTP Error 403: Forbidden",
    "n": 0
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 25 listings",
-   "n": 25
+   "line": "[ok] craigslist 'latitude 5420': 27 listings",
+   "n": 27
   },
   {
    "line": "[ok] craigslist 'latitude 7490': 12 listings",
@@ -128,16 +128,16 @@
    "n": 7
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 44 listings",
-   "n": 44
+   "line": "[ok] craigslist 'elitebook 840': 43 listings",
+   "n": 43
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
    "n": 17
   },
   {
-   "line": "[ok] craigslist 'latitude lot': 10 listings",
-   "n": 10
+   "line": "[ok] craigslist 'latitude lot': 9 listings",
+   "n": 9
   },
   {
    "line": "[ok] craigslist 'thinkpad lot': 16 listings",
@@ -149,15 +149,15 @@
   "craigslist_rows": 135,
   "craigslist_requests": 32,
   "qualifying": 67,
-  "rankable": 54
+  "rankable": 55
  },
  "rejects": {
-  "parts": 31,
+  "parts": 30,
   "implausible_price": 5,
-  "unrecognised": 218,
+  "unrecognised": 224,
   "not_a_laptop": 7,
-  "below_min_spec": 25,
-  "duplicate": 43
+  "below_min_spec": 24,
+  "duplicate": 44
  },
  "reject_samples": [
   {
@@ -420,6 +420,41 @@
    "body_checked": true,
    "condition_flags": [],
    "condition_soft": []
+  },
+  {
+   "cpu_gen": 11,
+   "gen_source": "model",
+   "cpu": null,
+   "ram_gb": null,
+   "storage_gb": null,
+   "lot_size": 1,
+   "model": "Dell Latitude 5420",
+   "family": "latitude_5400",
+   "source": "Craigslist losangeles",
+   "source_kind": "craigslist",
+   "title": "Dell Latitude 5420",
+   "price": 160.0,
+   "region": "losangeles",
+   "url": "https://www.craigslist.org/view/d/tustin-dell-latitude-5420/jCWmap2LzpiuS1XR81pQdf",
+   "lat": 33.7364,
+   "lon": -117.8229,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "tustin-dell-latitude-5420",
+   "price_basis": "lot",
+   "spec_complete": false,
+   "unit_price": 160.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 190.0,
+   "anchor": 204.0,
+   "anchor_basis": "configured benchmark (11 gen)",
+   "ratio": 0.931,
+   "band": "pass",
+   "vs_anchor_pct": -6.9,
+   "doa_per_unit": null,
+   "ceiling_breach": true
   },
   {
    "cpu_gen": 10,
@@ -1122,41 +1157,6 @@
    "ratio": 1.375,
    "band": "pass",
    "vs_anchor_pct": 37.5,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 8,
-   "gen_source": "cpu",
-   "cpu": "i5 8th",
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "Dell Latitude 7490",
-   "family": "latitude_7400",
-   "source": "Craigslist seattle",
-   "source_kind": "craigslist",
-   "title": "DELL Latitude 7490 14.1\" i5 8th Gen Business Grade Laptop. Near Mint.",
-   "price": 320.0,
-   "region": "seattle",
-   "url": "https://www.craigslist.org/view/d/agassiz-dell-latitude-i5-8th-gen/vdHbRrd1S212oDE6mgDHQ2",
-   "lat": 49.2372,
-   "lon": -121.7662,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "agassiz-dell-latitude-i5-8th-gen",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 320.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 350.0,
-   "anchor": 240.0,
-   "anchor_basis": "configured benchmark (8 gen)",
-   "ratio": 1.458,
-   "band": "pass",
-   "vs_anchor_pct": 45.8,
    "doa_per_unit": null,
    "ceiling_breach": true
   }
