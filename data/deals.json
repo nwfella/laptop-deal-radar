@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31 19:22 UTC",
+ "generated_utc": "2027-01-02 03:25 UTC",
  "config": {
   "want_units": 3,
   "budget_usd": 700,
@@ -70,7 +70,20 @@
   }
  },
  "anchors": {
-  "families": {},
+  "families": {
+   "latitude_5400|12": {
+    "family": "latitude_5400",
+    "gen": 12,
+    "label": "Latitude 5400-series",
+    "usd": 204.0,
+    "n": 3,
+    "live": true,
+    "observed_min": 519.0,
+    "observed_median": 569.0,
+    "configured": 204.0,
+    "basis": "cheapest warranted observed $519.00 (3 listings) vs configured $204.00 - using the lower"
+   }
+  },
   "by_gen": {
    "11": {
     "usd": 204.0,
@@ -89,8 +102,10 @@
     "note": "fallback when a generation cannot be resolved - set to the lowest tier so an unknown spec is judged conservatively"
    }
   },
-  "live_keys": [],
-  "updated_utc": "2026-12-31T19:19:17Z"
+  "live_keys": [
+   "latitude_5400|12"
+  ],
+  "updated_utc": "2027-01-02T03:23:14Z"
  },
  "family_labels": {
   "latitude_5400": "Latitude 5400-series",
@@ -104,32 +119,32 @@
  },
  "source_health": [
   {
-   "line": "[FAIL] GreenIT (IE): HTTP Error 403: Forbidden",
-   "n": 0
+   "line": "[ok] GreenIT (IE): 13 comparable laptops of 22 available",
+   "n": 13
   },
   {
-   "line": "[FAIL] Refurb.io (US): HTTP Error 403: Forbidden",
-   "n": 0
+   "line": "[ok] Refurb.io (US): 26 comparable laptops of 33 available",
+   "n": 26
   },
   {
-   "line": "[ok] craigslist 'latitude 5420': 27 listings",
-   "n": 27
+   "line": "[ok] craigslist 'latitude 5420': 25 listings",
+   "n": 25
   },
   {
-   "line": "[ok] craigslist 'latitude 7490': 12 listings",
-   "n": 12
+   "line": "[ok] craigslist 'latitude 7490': 11 listings",
+   "n": 11
   },
   {
    "line": "[ok] craigslist 'latitude 5490': 4 listings",
    "n": 4
   },
   {
-   "line": "[ok] craigslist 'thinkpad t480': 7 listings",
-   "n": 7
+   "line": "[ok] craigslist 'thinkpad t480': 8 listings",
+   "n": 8
   },
   {
-   "line": "[ok] craigslist 'elitebook 840': 43 listings",
-   "n": 43
+   "line": "[ok] craigslist 'elitebook 840': 42 listings",
+   "n": 42
   },
   {
    "line": "[ok] craigslist 'laptop lot': 17 listings",
@@ -145,92 +160,131 @@
   }
  ],
  "counts": {
-  "anchor_rows": 0,
-  "craigslist_rows": 135,
+  "anchor_rows": 39,
+  "craigslist_rows": 132,
   "craigslist_requests": 32,
-  "qualifying": 67,
-  "rankable": 55
+  "qualifying": 99,
+  "rankable": 62
  },
  "rejects": {
-  "parts": 30,
+  "parts": 34,
+  "unrecognised": 223,
+  "not_a_laptop": 13,
   "implausible_price": 5,
-  "unrecognised": 224,
-  "not_a_laptop": 7,
-  "below_min_spec": 24,
-  "duplicate": 44
+  "below_min_spec": 29,
+  "duplicate": 43
  },
  "reject_samples": [
   {
    "reason": "parts",
-   "title": "Dell Latitude 5420 14\u201d i5 8GB 256G NVMe SSD Laptop Win11 USB-C Charger",
-   "price": 250.0
+   "title": "DICOTA Laptop Sleeve PERFECT 15-15.6\"",
+   "price": 29.0
   },
   {
    "reason": "parts",
-   "title": "DELL 130W 19.5V 6.7A  AC Adapter Dell XPS15 XPS1 ALIENWARE",
-   "price": 35.0
+   "title": "DICOTA Laptop Sleeve PERFECT 14-14.1\"",
+   "price": 29.0
   },
   {
-   "reason": "implausible_price",
-   "title": "Dell Latitude 5420 14\" Windows 11 laptop",
-   "price": 170.0
+   "reason": "unrecognised",
+   "title": "Mobilis The One Essential 35.6 cm (14\") Briefcase Black, Grey",
+   "price": 15.0
   },
   {
    "reason": "parts",
-   "title": "Dell Latitude 5420 14\" Matte LCD FHD Screen Assembly B grade",
-   "price": 100.0
+   "title": "DICOTA Laptop Sleeve PERFECT 16-17.3\"",
+   "price": 29.0
   },
   {
    "reason": "unrecognised",
-   "title": "Dell Refurbished, In the box Dell Latitude Laptop i7, 16GB RAM,",
-   "price": 320.0
+   "title": "TERRA Laptop Bag PRO818 (17.3\")",
+   "price": 30.0
   },
   {
    "reason": "unrecognised",
-   "title": "Dell Latitude *i7* Laptop",
-   "price": 300.0
-  },
-  {
-   "reason": "parts",
-   "title": "Dell Latitude 5420 14\" Matte LCD FHD Screen Assembly B grade",
-   "price": 100.0
+   "title": "TERRA Laptop Bag PRO813 (14.1\")",
+   "price": 30.0
   },
   {
    "reason": "unrecognised",
-   "title": "Dell Refurbished, In the box Dell Latitude Laptop i7, 16GB RAM,",
-   "price": 320.0
+   "title": "TERRA Laptop Bag PRO811 (13.3\")",
+   "price": 30.0
   },
   {
    "reason": "unrecognised",
-   "title": "Dell Latitude *i7* Laptop",
-   "price": 300.0
-  },
-  {
-   "reason": "implausible_price",
-   "title": "Dell Latitude 5420 14\" Windows 11 laptop",
-   "price": 170.0
+   "title": "ASUS BR12CT-C81XA-3Y | Intel N150 | 8GB RAM | 128GB SSD | Windows 11 Pro | 3 Year Warranty",
+   "price": 489.0
   },
   {
    "reason": "unrecognised",
-   "title": "Dell Latitude E7490 Laptop \u2013 i7, 16GB RAM, 512GB SSD",
-   "price": 295.0
+   "title": "Manhattan London Laptop Bag 15.6\"",
+   "price": 15.0
   },
   {
-   "reason": "unrecognised",
-   "title": "Dell Latitude E7490 Laptop \u2013 i7, 16GB RAM, 512GB SSD",
-   "price": 295.0
+   "reason": "not_a_laptop",
+   "title": "Lenovo Chromebook 500e Gen 3 2-in-1  Intel N5100 8GB 64GB SSD 11.6\"  Refurbished",
+   "price": 339.0
+  },
+  {
+   "reason": "not_a_laptop",
+   "title": "Acer 311 Chromebook 11.6\" N4020 32GB 4GB RAM Touchscreen ChromeOS",
+   "price": 159.0
+  },
+  {
+   "reason": "not_a_laptop",
+   "title": "HP Chromebook 11 G8 EE AMD A4-9120C 32GB eMMC 4GB RAM 11.6\" Chrome OS - Refurbished",
+   "price": 149.0
   }
  ],
  "solution": {
   "want_units": 3,
   "budget_usd": 700.0,
-  "units_found": 1,
-  "spent_usd": 180.0,
-  "per_unit": 180.0,
+  "units_found": 2,
+  "spent_usd": 330.0,
+  "per_unit": 165.0,
   "feasible": false,
   "blocked_by_budget": false,
-  "candidates_considered": 1,
+  "candidates_considered": 2,
   "picks": [
+   {
+    "cpu_gen": 8,
+    "gen_source": "cpu",
+    "cpu": "Core I5-8350U",
+    "ram_gb": 16,
+    "storage_gb": 256,
+    "lot_size": 1,
+    "model": "Lenovo ThinkPad T480",
+    "family": "thinkpad_t",
+    "source": "Craigslist sfbay",
+    "source_kind": "craigslist",
+    "title": "Lenovo Thinkpad T480s Intel Core I5-8350U @ 1.7GHz/16GB/256GB SSD",
+    "price": 120.0,
+    "region": "sfbay",
+    "url": "https://www.craigslist.org/view/d/santa-clara-lenovo-thinkpad-t480s-intel/sUFFQSr8Dxo4g5GNocUy8g",
+    "lat": 37.3492,
+    "lon": -121.953,
+    "shipping_usd": 0.0,
+    "shipping_known": true,
+    "chargers_included": false,
+    "slug": "santa-clara-lenovo-thinkpad-t480s-intel",
+    "price_basis": "lot",
+    "spec_complete": true,
+    "unit_price": 120.0,
+    "unit_shipping": 0.0,
+    "charger_cost": 30,
+    "delivered_per_unit": 150.0,
+    "anchor": 240.0,
+    "anchor_basis": "configured benchmark (8 gen)",
+    "ratio": 0.625,
+    "band": "fair",
+    "vs_anchor_pct": -37.5,
+    "doa_per_unit": null,
+    "ceiling_breach": false,
+    "spec_source": "body",
+    "body_checked": true,
+    "condition_flags": [],
+    "condition_soft": []
+   },
    {
     "cpu_gen": 8,
     "gen_source": "model",
@@ -273,6 +327,45 @@
   ]
  },
  "deals": [
+  {
+   "cpu_gen": 8,
+   "gen_source": "cpu",
+   "cpu": "Core I5-8350U",
+   "ram_gb": 16,
+   "storage_gb": 256,
+   "lot_size": 1,
+   "model": "Lenovo ThinkPad T480",
+   "family": "thinkpad_t",
+   "source": "Craigslist sfbay",
+   "source_kind": "craigslist",
+   "title": "Lenovo Thinkpad T480s Intel Core I5-8350U @ 1.7GHz/16GB/256GB SSD",
+   "price": 120.0,
+   "region": "sfbay",
+   "url": "https://www.craigslist.org/view/d/santa-clara-lenovo-thinkpad-t480s-intel/sUFFQSr8Dxo4g5GNocUy8g",
+   "lat": 37.3492,
+   "lon": -121.953,
+   "shipping_usd": 0.0,
+   "shipping_known": true,
+   "chargers_included": false,
+   "slug": "santa-clara-lenovo-thinkpad-t480s-intel",
+   "price_basis": "lot",
+   "spec_complete": true,
+   "unit_price": 120.0,
+   "unit_shipping": 0.0,
+   "charger_cost": 30,
+   "delivered_per_unit": 150.0,
+   "anchor": 240.0,
+   "anchor_basis": "configured benchmark (8 gen)",
+   "ratio": 0.625,
+   "band": "fair",
+   "vs_anchor_pct": -37.5,
+   "doa_per_unit": null,
+   "ceiling_breach": false,
+   "spec_source": "body",
+   "body_checked": true,
+   "condition_flags": [],
+   "condition_soft": []
+  },
   {
    "cpu_gen": 8,
    "gen_source": "model",
@@ -733,41 +826,6 @@
    "ratio": 1.041,
    "band": "pass",
    "vs_anchor_pct": 4.1,
-   "doa_per_unit": null,
-   "ceiling_breach": true
-  },
-  {
-   "cpu_gen": 11,
-   "gen_source": "model",
-   "cpu": null,
-   "ram_gb": null,
-   "storage_gb": null,
-   "lot_size": 1,
-   "model": "Dell Latitude 5420",
-   "family": "latitude_5400",
-   "source": "Craigslist losangeles",
-   "source_kind": "craigslist",
-   "title": "Dell Latitude 5420",
-   "price": 240.0,
-   "region": "losangeles",
-   "url": "https://www.craigslist.org/view/d/garden-grove-dell-latitude-5420/1xqAw67D8pQbGG42U47r8t",
-   "lat": 33.775,
-   "lon": -117.974,
-   "shipping_usd": 0.0,
-   "shipping_known": true,
-   "chargers_included": false,
-   "slug": "garden-grove-dell-latitude-5420",
-   "price_basis": "lot",
-   "spec_complete": false,
-   "unit_price": 240.0,
-   "unit_shipping": 0.0,
-   "charger_cost": 30,
-   "delivered_per_unit": 270.0,
-   "anchor": 204.0,
-   "anchor_basis": "configured benchmark (11 gen)",
-   "ratio": 1.324,
-   "band": "pass",
-   "vs_anchor_pct": 32.4,
    "doa_per_unit": null,
    "ceiling_breach": true
   },
